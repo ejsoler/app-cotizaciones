@@ -21,26 +21,62 @@
     ],
     "mac": {
       "category": "public.app-category.business",
+      "icon": "build/icon.icns",
+      "identity": "-",
       "target": [
-        "dmg",
-        "zip"
-      ],
-      "icon": "build/icon.icns"
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ]
     },
     "win": {
+      "icon": "build/icon.png",
       "target": [
-        "nsis",
-        "portable"
-      ],
-      "icon": "build/icon.png"
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
     },
     "linux": {
-      "target": [
-        "AppImage",
-        "deb"
-      ],
+      "icon": "build/icon.png",
       "category": "Office",
-      "icon": "build/icon.png"
+      "maintainer": "ejsoler <24614965+ejsoler@users.noreply.github.com>",
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "deb",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "artifactName": "Cotizaciones-${version}-${os}-${arch}.${ext}",
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Cotizaciones-Setup-${version}-win-x64.${ext}"
+    },
+    "portable": {
+      "artifactName": "Cotizaciones-${version}-win-x64-portable.${ext}"
     }
   },
   "dependencies": {
@@ -50,5 +86,10 @@
     "electron": "^45.5.0",
     "electron-builder": "^26.18.0"
   },
-  "author": "Cotizaciones"
+  "author": {
+    "name": "Emmanuel J. Soler Méndez",
+    "email": "24614965+ejsoler@users.noreply.github.com"
+  },
+  "homepage": "https://github.com/ejsoler/app-cotizaciones",
+  "license": "MIT"
 }
