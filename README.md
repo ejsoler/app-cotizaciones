@@ -54,3 +54,9 @@ Se generan en `dist/`. Cada sistema se compila mejor desde ese mismo sistema.
 Si Cotizaciones te resulta útil, puedes apoyar su desarrollo en Ko-fi:
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ejsoler)
+
+## Licencia
+
+[MIT](LICENSE)
+
+La app incluye [ExcelJS](https://github.com/exceljs/exceljs) (MIT) y [Electron](https://www.electronjs.org) (MIT).
