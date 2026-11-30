@@ -2,9 +2,13 @@
 
 Aplicación de escritorio (macOS, Windows y Linux) hecha con Electron para crear cotizaciones, guardar clientes y exportar a PDF y Excel con la imagen de tu empresa.
 
-[![Apóyame en Ko-fi](https://img.shields.io/badge/Ko--fi-Ap%C3%B3yame-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/ejsoler)
+<p align="center">
+  <a href="https://ko-fi.com/ejsoler"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Apóyame en Ko-fi" /></a>
+</p>
 
-![Cotizaciones](docs/screenshots/1-cotizaciones.png)
+<p align="center">
+  <img src="docs/screenshots/1-cotizaciones.png" alt="Lista de cotizaciones con resumen" />
+</p>
 
 ## Funciones
 - **Clientes**: alta, edición y baja; ficha con todas sus cotizaciones y el total aceptado.
@@ -46,4 +50,7 @@ Se generan en `dist/`. Cada sistema se compila mejor desde ese mismo sistema.
 - `build/`: ícono de la app.
 
 ## Apoyo
-Si la app te resulta útil, puedes apoyar su desarrollo en [ko-fi.com/ejsoler](https://ko-fi.com/ejsoler). ¡Gracias!
+
+Si Cotizaciones te resulta útil, puedes apoyar su desarrollo en Ko-fi:
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ejsoler)
