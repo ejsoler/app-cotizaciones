@@ -10,6 +10,21 @@ Aplicación de escritorio (macOS, Windows y Linux) hecha con Electron para crear
   <img src="docs/screenshots/1-cotizaciones.png" alt="Lista de cotizaciones con resumen" />
 </p>
 
+## Descargar
+
+Descarga la última versión desde [**Releases**](https://github.com/ejsoler/app-cotizaciones/releases/latest):
+
+| Sistema | Archivo |
+|---|---|
+| macOS (Apple Silicon) | [`Cotizaciones-1.0.0-mac-arm64.dmg`](https://github.com/ejsoler/app-cotizaciones/releases/download/v1.0.0/Cotizaciones-1.0.0-mac-arm64.dmg) |
+| macOS (Intel) | [`Cotizaciones-1.0.0-mac-x64.dmg`](https://github.com/ejsoler/app-cotizaciones/releases/download/v1.0.0/Cotizaciones-1.0.0-mac-x64.dmg) |
+| Windows (instalador) | [`Cotizaciones-Setup-1.0.0-win-x64.exe`](https://github.com/ejsoler/app-cotizaciones/releases/download/v1.0.0/Cotizaciones-Setup-1.0.0-win-x64.exe) |
+| Windows (portable) | [`Cotizaciones-1.0.0-win-x64-portable.exe`](https://github.com/ejsoler/app-cotizaciones/releases/download/v1.0.0/Cotizaciones-1.0.0-win-x64-portable.exe) |
+| Linux (AppImage) | [`Cotizaciones-1.0.0-linux-x86_64.AppImage`](https://github.com/ejsoler/app-cotizaciones/releases/download/v1.0.0/Cotizaciones-1.0.0-linux-x86_64.AppImage) |
+| Linux (Debian/Ubuntu) | [`Cotizaciones-1.0.0-linux-amd64.deb`](https://github.com/ejsoler/app-cotizaciones/releases/download/v1.0.0/Cotizaciones-1.0.0-linux-amd64.deb) |
+
+Los instaladores no están firmados: la primera vez, el sistema puede pedir confirmación para abrirlos (en macOS, clic derecho → *Abrir*; en Windows, *Más información* → *Ejecutar de todas formas*). Los detalles están en las [notas del release](https://github.com/ejsoler/app-cotizaciones/releases/tag/v1.0.0).
+
 ## Funciones
 - **Clientes**: alta, edición y baja; ficha con todas sus cotizaciones y el total aceptado.
 - **Cotizaciones**: partidas con cantidad, unidad, precio y descuento; impuesto; estado (Borrador, Enviada, Aceptada, Rechazada); numeración automática; duplicar; vista previa en vivo.
